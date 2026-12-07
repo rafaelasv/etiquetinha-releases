@@ -1,2 +1,4 @@
-# etiquetinha-releases
-Instaladores do Etiquetinha, app para converter etiquetas de envio em 100x150 mm.
+# Etiquetinha — instaladores
+
+Aqui ficam só os instaladores do Etiquetinha, usados pela atualização automática do app.
+O programa é de uso privado e não tem código neste repositório.
